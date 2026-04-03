@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Provider's Guide to 3D Printed Casts | ActivArmor</title>
+<meta name="description" content="Free guide for orthopedic practices: Clinical outcomes, insurance reimbursement, and how to offer ActivArmor 3D printed casts in your clinic.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --teal:#005982;
+  --teal-dark:#004468;
+  --teal-mid:#1C90BD;
+  --teal-light:#2AA8D8;
+  --teal-bg:#0B7BAA;
+  --red:#DD4040;
+  --red-dark:#C43535;
+  --red-glow:rgba(221,64,64,0.15);
+  --white:#fff;
+  --off-white:#F5F7FA;
+  --cream:#FFF5F0;
+  --text:#333;
+  --text-light:#666;
+  --text-on-teal:rgba(255,255,255,0.85);
+  --border:rgba(0,0,0,0.08);
+}
+html{scroll-behavior:smooth}
+body{font-family:'Open Sans',sans-serif;color:var(--text);background:var(--white);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+.container{max-width:1140px;margin:0 auto;padding:0 32px}
+h1,h2,h3{font-family:'Rajdhani',sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:0.02em}
+
+/* NAV */
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,0.97);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:12px 0}
+.nav .container{display:flex;justify-content:space-between;align-items:center}
+.nav-logo img{height:44px;width:auto}
+.nav-cta{background:var(--red);color:var(--white);font-family:'Rajdhani',sans-serif;font-size:14px;font-weight:700;padding:12px 28px;border-radius:300px;text-decoration:none;text-transform:uppercase;letter-spacing:1px;transition:all .25s}
+.nav-cta:hover{background:var(--red-dark);box-shadow:0 4px 16px var(--red-glow)}
+
+/* HERO */
+.hero{padding:130px 0 80px;background:var(--teal);color:var(--white);position:relative;overflow:hidden}
+.hero::after{content:'';position:absolute;top:-200px;right:-200px;width:500px;height:500px;background:radial-gradient(circle,rgba(255,255,255,0.04) 0%,transparent 70%);pointer-events:none}
+.hero .container{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center;position:relative;z-index:2}
+.hero-content{max-width:540px}
+.hero-badge{display:inline-block;font-family:'Rajdhani',sans-serif;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:2.5px;color:var(--teal-light);border:1px solid rgba(42,168,216,0.35);padding:7px 18px;border-radius:300px;margin-bottom:24px;background:rgba(42,168,216,0.08)}
+.hero h1{font-size:clamp(30px,4.5vw,46px);font-weight:700;line-height:1.1;margin-bottom:16px;text-transform:uppercase}
+.hero h1 .accent{color:var(--teal-light)}
+.hero-sub{font-size:16px;color:var(--text-on-teal);margin-bottom:32px;line-height:1.75;font-weight:300}
+.hero-stats{display:flex;gap:36px;margin-top:36px;padding-top:24px;border-top:1px solid rgba(255,255,255,0.12)}
+.hero-stat-num{font-family:'Rajdhani',sans-serif;font-size:30px;font-weight:700;color:var(--teal-light);line-height:1}
+.hero-stat-label{font-size:11px;color:rgba(255,255,255,0.5);margin-top:4px;text-transform:uppercase;letter-spacing:.8px;font-weight:600}
+
+/* FORM */
+.hero-form{background:var(--white);border-radius:12px;padding:36px 28px;box-shadow:0 20px 60px rgba(0,0,0,0.15);color:var(--text)}
+.hero-form h3{font-size:22px;text-align:center;margin-bottom:4px;color:var(--teal);text-transform:uppercase}
+.hero-form .form-sub{text-align:center;color:var(--text-light);font-size:13px;margin-bottom:24px}
+.form-group{margin-bottom:13px}
+.form-group label{display:block;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:var(--text-light);margin-bottom:5px}
+.form-group input,.form-group select{width:100%;background:var(--off-white);border:1px solid var(--border);border-radius:6px;padding:13px 15px;font-family:'Open Sans',sans-serif;font-size:15px;color:var(--text);outline:none;transition:border-color .25s}
+.form-group input:focus,.form-group select:focus{border-color:var(--teal-mid)}
+.form-group select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='%23666'%3E%3Cpath d='M7 10l5 5 5-5z'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 15px center;cursor:pointer}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.form-submit{width:100%;background:var(--red);color:var(--white);font-family:'Rajdhani',sans-serif;font-weight:700;font-size:16px;padding:16px;border:none;border-radius:300px;cursor:pointer;transition:all .25s;margin-top:8px;text-transform:uppercase;letter-spacing:1.5px}
+.form-submit:hover{background:var(--red-dark);box-shadow:0 6px 20px var(--red-glow)}
+.form-disclaimer{font-size:10px;color:var(--text-light);text-align:center;margin-top:14px;line-height:1.5}
+
+/* CREDIBILITY */
+.cred-bar{padding:24px 0;background:var(--off-white);border-bottom:1px solid var(--border)}
+.cred-inner{display:flex;justify-content:center;align-items:center;gap:36px;flex-wrap:wrap}
+.cred-item{font-size:13px;font-weight:700;color:var(--teal);text-transform:uppercase;letter-spacing:.8px;display:flex;align-items:center;gap:8px}
+.cred-item svg{width:16px;height:16px;fill:var(--red);flex-shrink:0}
+
+/* TEAL SECTIONS */
+.section-teal{padding:88px 0;background:var(--teal);color:var(--white)}
+.section-teal h2{font-size:clamp(26px,3.5vw,40px);color:var(--white);text-align:center;margin-bottom:16px}
+.section-teal .lead{font-size:16px;color:var(--text-on-teal);text-align:center;max-width:660px;margin:0 auto 48px;line-height:1.7}
+
+/* WHITE SECTIONS */
+.section-white{padding:88px 0;background:var(--white)}
+.section-white h2{font-size:clamp(26px,3.5vw,40px);color:var(--teal);text-align:center;margin-bottom:16px}
+.section-white .lead{font-size:16px;color:var(--text-light);text-align:center;max-width:660px;margin:0 auto 48px;line-height:1.7}
+
+/* GUIDE GRID */
+.guide-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.guide-card{padding:32px 24px;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);border-radius:10px;transition:border-color .25s}
+.guide-card:hover{border-color:rgba(255,255,255,0.25)}
+.guide-card h4{font-family:'Rajdhani',sans-serif;font-size:17px;font-weight:700;color:var(--white);margin-bottom:10px;text-transform:uppercase}
+.guide-card p{font-size:14px;color:var(--text-on-teal);line-height:1.65}
+
+/* SPLIT */
+.split{display:grid;grid-template-columns:1fr 1fr;min-height:480px}
+.split-content{padding:64px 48px;display:flex;flex-direction:column;justify-content:center}
+.split-content h2{font-size:clamp(26px,3vw,38px);color:var(--teal);margin-bottom:12px}
+.split-content p{font-size:15px;color:var(--text-light);line-height:1.75;margin-bottom:24px}
+.split-image{background-size:cover;background-position:center;min-height:400px}
+.feature-list{list-style:none;margin:20px 0 28px}
+.feature-list li{display:flex;align-items:center;gap:12px;padding:8px 0;font-size:15px;font-weight:500;color:var(--text)}
+.feature-list li::before{content:'';width:8px;height:8px;border-radius:50%;background:var(--teal-mid);flex-shrink:0}
+.split-cta{display:inline-block;background:var(--red);color:var(--white);font-family:'Rajdhani',sans-serif;font-weight:700;padding:14px 36px;border-radius:300px;text-decoration:none;text-transform:uppercase;letter-spacing:1px;font-size:14px;transition:all .25s;align-self:flex-start}
+.split-cta:hover{background:var(--red-dark);box-shadow:0 4px 16px var(--red-glow)}
+
+/* STATS */
+.stats-row{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:40px}
+.stat-card{text-align:center;padding:28px 16px;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);border-radius:10px}
+.stat-num{font-family:'Rajdhani',sans-serif;font-size:36px;font-weight:700;color:var(--teal-light);line-height:1;margin-bottom:6px}
+.stat-label{font-size:12px;color:var(--text-on-teal);text-transform:uppercase;letter-spacing:.8px;font-weight:600}
+
+/* PARTNERS */
+.partners{padding:56px 0;background:var(--off-white)}
+.partners h2{font-size:clamp(22px,2.5vw,32px);color:var(--teal);text-align:center;margin-bottom:32px}
+.partner-grid{display:flex;justify-content:center;align-items:center;gap:32px;flex-wrap:wrap;font-size:14px;font-weight:600;color:#999}
+
+/* CTA SECTION */
+.section-cta{padding:100px 0;background:var(--red);text-align:center;position:relative;overflow:hidden}
+.section-cta::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(0,0,0,0.1) 0%,transparent 50%);pointer-events:none}
+.section-cta h2{font-size:clamp(28px,4vw,44px);color:var(--white);margin-bottom:16px;position:relative;z-index:2}
+.section-cta p{font-size:16px;color:rgba(255,255,255,0.85);max-width:560px;margin:0 auto 36px;line-height:1.7;position:relative;z-index:2}
+.btn-white{display:inline-block;background:var(--white);color:var(--red);font-family:'Rajdhani',sans-serif;font-size:16px;font-weight:700;padding:18px 48px;border-radius:300px;text-decoration:none;transition:all .25s;text-transform:uppercase;letter-spacing:1px;position:relative;z-index:2}
+.btn-white:hover{box-shadow:0 8px 32px rgba(0,0,0,0.2);transform:translateY(-2px)}
+
+/* AUTHORITY */
+.authority{padding:88px 0;background:var(--white)}
+.authority-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.authority h2{font-size:clamp(26px,3vw,36px);color:var(--teal);margin-bottom:16px}
+.authority p{font-size:15px;color:var(--text-light);margin-bottom:12px;line-height:1.75}
+.auth-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:28px}
+.auth-stat{padding:20px;background:var(--off-white);border:1px solid var(--border);border-radius:8px;text-align:center}
+.auth-stat-num{font-family:'Rajdhani',sans-serif;font-size:28px;font-weight:700;color:var(--teal);line-height:1}
+.auth-stat-label{font-size:11px;color:var(--text-light);text-transform:uppercase;letter-spacing:.5px;margin-top:4px;font-weight:600}
+
+/* FOOTER */
+.footer{padding:36px 0;background:var(--teal-dark);text-align:center}
+.footer-inner{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px}
+.footer-logo img{height:32px;filter:brightness(0) invert(1);opacity:.7}
+.footer-text{font-size:11px;color:rgba(255,255,255,0.4)}
+.footer-links{display:flex;gap:20px}
+.footer-links a{font-size:11px;color:rgba(255,255,255,0.4);text-decoration:none}
+.footer-links a:hover{color:var(--teal-light)}
+
+@media(max-width:900px){
+  .hero .container,.split,.authority-grid{grid-template-columns:1fr}
+  .hero-content{max-width:100%;text-align:center}
+  .hero-stats{justify-content:center}
+  .split-image{min-height:280px;order:-1}
+  .split-content{padding:40px 24px}
+  .guide-grid,.stats-row{grid-template-columns:1fr 1fr}
+}
+@media(max-width:600px){
+  .hero{padding:110px 0 60px}
+  .hero-stats{flex-direction:column;gap:14px;align-items:center}
+  .form-row{grid-template-columns:1fr}
+  .guide-grid,.stats-row{grid-template-columns:1fr}
+  .cred-inner{gap:16px}
+  .auth-stats{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+<div class="container">
+  <a href="https://www.activarmor.com" class="nav-logo"><img src="https://images.squarespace-cdn.com/content/v1/644adb0946d35d6040d9431a/6fefde01-c3a2-4833-b9b3-252d7f43b352/ActiveArmor+Logo+Horizontal+Transparent.png" alt="ActivArmor"></a>
+  <a href="#get-guide" class="nav-cta">Get the Provider Guide</a>
+</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="get-guide">
+<div class="container">
+  <div class="hero-content">
+    <div class="hero-badge">Free Provider Guide</div>
+    <h1>Offer 3D Printed <span class="accent">Waterproof Casts</span> in Your Practice</h1>
+    <p class="hero-sub">Clinical outcomes, insurance reimbursement details, and everything your practice needs to evaluate ActivArmor's FDA-listed 3D printed cast technology. Used by 25+ clinics, military hospitals, and the VA.</p>
+    <div class="hero-stats">
+      <div><div class="hero-stat-num">25+</div><div class="hero-stat-label">Clinic Partners</div></div>
+      <div><div class="hero-stat-num">FDA</div><div class="hero-stat-label">Class 1 Listed</div></div>
+      <div><div class="hero-stat-num">$1.3M</div><div class="hero-stat-label">SBIR Grant</div></div>
+    </div>
+  </div>
+  <div class="hero-form">
+    <h3>Get the Provider Guide</h3>
+    <p class="form-sub">Free download. Clinical data included.</p>
+    <form id="lead-form" onsubmit="handleSubmit(event)">
+      <div class="form-row">
+        <div class="form-group"><label>First Name</label><input type="text" name="firstName" placeholder="First Name" required></div>
+        <div class="form-group"><label>Last Name</label><input type="text" name="lastName" placeholder="Last Name" required></div>
+      </div>
+      <div class="form-group"><label>Work Email</label><input type="email" name="email" placeholder="you@clinic.com" required></div>
+      <div class="form-group"><label>Practice / Organization</label><input type="text" name="practice" placeholder="Practice or hospital name" required></div>
+      <div class="form-group"><label>Your Role</label>
+        <select name="role" required>
+          <option value="" disabled selected>Select your role</option>
+          <option value="orthopedic-surgeon">Orthopedic Surgeon</option>
+          <option value="practice-manager">Practice Manager</option>
+          <option value="sports-medicine">Sports Medicine Physician</option>
+          <option value="hand-surgeon">Hand Surgeon</option>
+          <option value="administrator">Hospital Administrator</option>
+          <option value="other">Other</option>
+        </select>
+      </div>
+      <button type="submit" class="form-submit">Download the Provider Guide</button>
+    </form>
+    <p class="form-disclaimer">By downloading this guide, you agree to receive communications from ActivArmor. We respect your privacy and will never share your data with third parties.</p>
+  </div>
+</div>
+</section>
+
+<!-- CREDIBILITY -->
+<div class="cred-bar">
+<div class="container">
+  <div class="cred-inner">
+    <div class="cred-item"><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>FDA Class 1 Listed</div>
+    <div class="cred-item"><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>ISO 10993-5 Certified</div>
+    <div class="cred-item"><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>Military Deployed</div>
+    <div class="cred-item"><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>Insurance Covered</div>
+    <div class="cred-item"><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>Women-Owned (WOSB)</div>
+  </div>
+</div>
+</div>
+
+<!-- PRODUCT IMAGE -->
+<div class="split">
+  <div class="split-content">
+    <h2>The Next Generation of Orthopedic Casts</h2>
+    <p>ActivArmor uses 3D printing to create custom-fit, waterproof casts and splints that allow patients to shower, swim, and stay active while healing. Locked-on or removable per your clinical direction.</p>
+    <ul class="feature-list">
+      <li>Custom fabricated to each patient's anatomy</li>
+      <li>Waterproof, breathable, and sanitizable</li>
+      <li>Locked-on or removable per doctor's orders</li>
+      <li>Covered by most insurance plans</li>
+      <li>Point-of-care 3D printing with Insta-Armor</li>
+      <li>Recyclable and sustainable</li>
+    </ul>
+    <a href="#get-guide" class="split-cta">Download the Provider Guide</a>
+  </div>
+  <div class="split-image" style="background-image:url('https://images.squarespace-cdn.com/content/v1/644adb0946d35d6040d9431a/9368d10c-717f-4ca9-a2fa-436b9b4710eb/ActivArmor_GreenCast.jpg');background-size:contain;background-repeat:no-repeat;background-color:var(--off-white)"></div>
+</div>
+
+<!-- WHAT'S IN THE GUIDE -->
+<section class="section-teal">
+<div class="container">
+  <h2>Inside the Provider Guide</h2>
+  <p class="lead">Everything an orthopedic practice needs to evaluate and implement 3D printed cast technology.</p>
+  <div class="guide-grid">
+    <div class="guide-card"><h4>Clinical Outcomes</h4><p>Research showing ActivArmor works at least as well as traditional casts for immobilization, with improved hygiene and patient compliance.</p></div>
+    <div class="guide-card"><h4>Insurance Reimbursement</h4><p>Billing codes, reimbursement rates, and how ActivArmor is covered under most insurance plans. What your billing team needs to know.</p></div>
+    <div class="guide-card"><h4>Insta-Armor System</h4><p>How point-of-care 3D printing works. What equipment your clinic needs, space requirements, and the turnkey setup process.</p></div>
+    <div class="guide-card"><h4>Implementation Timeline</h4><p>What the first 30 days look like after you become a provider. Training, setup, and your first patient workflow.</p></div>
+    <div class="guide-card"><h4>Patient Experience</h4><p>Why patients request 3D printed casts by name. Satisfaction data and the competitive advantage of offering waterproof alternatives.</p></div>
+    <div class="guide-card"><h4>Military and VA Validation</h4><p>How Naval Medical Center San Diego, Walter Reed, and the Atlanta VA are using ActivArmor. What institutional adoption means for your practice.</p></div>
+  </div>
+  <div class="stats-row">
+    <div class="stat-card"><div class="stat-num">25+</div><div class="stat-label">Clinic Partners</div></div>
+    <div class="stat-card"><div class="stat-num">$1.3M</div><div class="stat-label">SBIR Grant</div></div>
+    <div class="stat-card"><div class="stat-num">10+</div><div class="stat-label">Years of Innovation</div></div>
+    <div class="stat-card"><div class="stat-num">3</div><div class="stat-label">Military Facilities</div></div>
+  </div>
+</div>
+</section>
+
+<!-- TESTIMONIAL -->
+<section class="section-white" style="padding:64px 0">
+<div class="container" style="max-width:800px;text-align:center">
+  <p style="font-size:22px;font-style:italic;color:var(--text);line-height:1.6;margin-bottom:20px;position:relative;padding:0 24px">"ActivArmor is a fantastic, innovative approach to fracture care. Our practice is proud to offer this technology to our patients."</p>
+  <p style="font-weight:700;color:var(--teal)">Dr. Jared Jones</p>
+  <p style="font-size:14px;color:var(--text-light)">Partner and Primary Care Sports Medicine Physician, Central Indiana Orthopedics</p>
+</div>
+</section>
+
+<!-- PARTNERS -->
+<section class="partners">
+<div class="container">
+  <h2>Our Proud Partners</h2>
+  <div class="partner-grid">
+    <span>Toledo Clinic</span>
+    <span>Children's Hospital Colorado</span>
+    <span>Jacksonville Orthopaedic Institute</span>
+    <span>St. Luke's University Health</span>
+    <span>Vail-Summit Orthopaedics</span>
+    <span>Central Indiana Orthopedics</span>
+    <span>Children's Hospital New Orleans</span>
+    <span>Naval Medical Center San Diego</span>
+    <span>Walter Reed</span>
+    <span>Atlanta VA</span>
+  </div>
+</div>
+</section>
+
+<!-- AUTHORITY -->
+<section class="authority">
+<div class="container">
+  <div class="authority-grid">
+    <div>
+      <h2>About ActivArmor</h2>
+      <p>Founded by Diana Hall, a chemical engineer from Colorado School of Mines, ActivArmor has been innovating 3D printed orthopedic devices for over a decade. Diana worked directly with the FDA to develop the test protocols for 3D printed wearables.</p>
+      <p>The company received a $1.3M SBIR Phase II grant from the Defense Health Agency to deploy systems at 11 military bases. ActivArmor is now used at Naval Medical Center San Diego, Walter Reed, and the first VA facility in Atlanta.</p>
+      <p>Diana was named Colorado Manufacturing Woman of the Year 2022 and has keynoted at MEDevice Boston on the future of point-of-care 3D printed exoskeletons.</p>
+      <div class="auth-stats">
+        <div class="auth-stat"><div class="auth-stat-num">FDA</div><div class="auth-stat-label">Class 1 Listed</div></div>
+        <div class="auth-stat"><div class="auth-stat-num">ISO</div><div class="auth-stat-label">10993-5 Certified</div></div>
+        <div class="auth-stat"><div class="auth-stat-num">WOSB</div><div class="auth-stat-label">SBA Certified</div></div>
+        <div class="auth-stat"><div class="auth-stat-num">2022</div><div class="auth-stat-label">CO Woman of the Year</div></div>
+      </div>
+    </div>
+    <div>
+      <img src="https://images.squarespace-cdn.com/content/v1/644adb0946d35d6040d9431a/94655ac3-4c95-4a19-a74c-61ec439ab8cc/ActivArmor+Provider" alt="ActivArmor Provider" style="border-radius:10px;box-shadow:0 16px 48px rgba(0,0,0,0.1)">
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="section-cta">
+<div class="container">
+  <h2>Ready to Offer 3D Printed Casts?</h2>
+  <p>Download the free Provider Guide. Get the clinical data, insurance details, and implementation roadmap your practice needs to evaluate ActivArmor.</p>
+  <a href="#get-guide" class="btn-white">Download the Provider Guide</a>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+<div class="container">
+  <div class="footer-inner">
+    <a href="https://www.activarmor.com" class="footer-logo"><img src="https://images.squarespace-cdn.com/content/v1/644adb0946d35d6040d9431a/6fefde01-c3a2-4833-b9b3-252d7f43b352/ActiveArmor+Logo+Horizontal+Transparent.png" alt="ActivArmor"></a>
+    <div class="footer-text">&copy; 2026 ActivArmor. Pueblo, CO 81005. 1-800-583-6690</div>
+    <div class="footer-links"><a href="https://www.activarmor.com" target="_blank">Website</a><a href="https://www.activarmor.com/provider" target="_blank">Become a Provider</a><a href="mailto:info@activarmor.com">Contact</a></div>
+  </div>
+</div>
+</footer>
+
+<script>
+function handleSubmit(e){
+  e.preventDefault();const form=e.target,btn=form.querySelector('.form-submit');
+  btn.textContent='SENDING...';btn.disabled=true;btn.style.opacity='.7';
+  setTimeout(()=>{form.innerHTML='<div style="text-align:center;padding:28px 0"><svg width="48" height="48" viewBox="0 0 24 24" fill="#1C90BD"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"/></svg><h3 style="margin:16px 0 8px;font-family:Rajdhani,sans-serif;font-size:20px;color:#005982;text-transform:uppercase">Guide on the Way</h3><p style="color:#666;font-size:15px">Check your inbox. Your Provider Guide is being delivered now.</p></div>';},1500);
+}
+document.querySelectorAll('a[href^="#"]').forEach(a=>{a.addEventListener('click',function(e){e.preventDefault();const t=document.querySelector(this.getAttribute('href'));if(t)t.scrollIntoView({behavior:'smooth',block:'start'})})});
+</script>
+
+</body>
+</html>
